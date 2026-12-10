@@ -5,7 +5,7 @@
 ### 🛠️ Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,csharp,lua,git,github,linux,kali,bash,vscode" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,c#,lua,git,github,linux,kali,bash,vscode" alt="Technologies and tools" />
 </p>
 
 ### 🔗 Connect With Me
