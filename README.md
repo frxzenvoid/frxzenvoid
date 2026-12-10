@@ -1,4 +1,4 @@
-<h1 align="left">root@A:#~</h1>
+<h1 align="left">frxzenvoid</h1>
 
 <h3 align="left">💻 Software Developer | 🔐 Cybersecurity Student</h3>
 
