@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="left">Hey 👋, I'm Asaf!</h1>
 
-<!--
-**frxzenvoid/frxzenvoid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="left">💻 Software Developer | 🔐 Cybersecurity Student</h3>
 
-Here are some ideas to get you started:
+### 🛠️ Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,linux,bash,vscode" alt="Technologies and tools" />
+</p>
+
+### 🔗 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/frxzenvoid">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
